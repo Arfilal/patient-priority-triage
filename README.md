@@ -132,5 +132,3 @@ Run the notebook from inside `notebooks/`; paths are relative (`../data`, `../im
 
 **Arfilal Faiznadi**: Data Analyst / Data Scientist
 [LinkedIn](https://www.linkedin.com/in/arfilal-faiznadi-059a40339/) · [Email](mailto:arfilalfaiznadi04@gmail.com)
-
-*Dataset source: add the original source and license here before publishing.*
